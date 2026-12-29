@@ -1,0 +1,9 @@
+file,graph,eligible_first,separated_first,first_TP,later_or_first_given_separation,detour_first,first_FP,later_or_first_given_detour,checks
+pilot,four,2047,460,312,368,1587,19,88,7393
+final,four,10759,2486,1708,2049,8273,138,531,38366
+general,bypass,562,422,310,356,140,11,21,1677
+general,eight,2850,679,424,528,2171,304,506,9388
+general,long,871,475,325,388,396,5,35,2656
+general,path,895,895,639,747,0,0,0,2395
+general,three,965,320,220,270,645,11,50,3317
+large,eight,10694,2798,1769,2191,7896,1142,1867,34756
