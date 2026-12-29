@@ -1,0 +1,12 @@
+path incidence and diffusion max error 4.440892098500626e-16 BFS pairing matched
+tree incidence and diffusion max error 4.440892098500626e-16 BFS pairing matched
+bypass incidence and diffusion max error 8.881784197001252e-16 BFS pairing matched
+661000 C largest block error 1.1102230246251565e-16 opening count mismatch 0
+661000 H largest block error 1.1102230246251565e-16 opening count mismatch 0
+661001 C largest block error 0.0 opening count mismatch 0
+661001 H largest block error 1.1102230246251565e-16 opening count mismatch 0
+661002 C largest block error 2.220446049250313e-16 opening count mismatch 0
+661002 H largest block error 2.220446049250313e-16 opening count mismatch 0
+path H, specialized map check passed for six conditions
+tree H, specialized map check passed for six conditions
+bypass H, specialized map check passed for six conditions

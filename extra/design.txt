@@ -1,0 +1,6 @@
+Prospective stress test locked before running this topology.
+2026-12-29 08:41 KST.
+
+Using only the observed validation bracket on path, Y and bypass we predict a negative population H minus C mean gain at lambda=0.25 and positive at lambda=0.5 for a network of four 16-cycles linked in a chain by three bridges. The endpoint comparisons, negative at 0 and positive at 1, are secondary checks. The graph was selected after the first three geometries to test external validity across multiple modules and redundant paths. This document records an internal design decision, not a public preregistration.
+
+Reuse the same parameters and protocol, with dt=0.4 since the largest Laplacian eigenvalue is 4.83015094715. Linearized explicit-midpoint relaxation is stable because 0.4 times this eigenvalue is below two. The largest line-graph degree is four. Use eight capped angular C training starts, labels 860100–860107, and 64 evaluation starts 861000–861063. Use one simultaneous 95 percent family over all four H minus C mean gains plus the differences 0.5 minus 0.25 and 1 minus 0. No retuning or exclusion of any draws. No prediction of a unique crossing.
